@@ -1,18 +1,18 @@
 ---
 name: brief-interview
-description: Set up, continue, fill, update or import into the user's Content Brain brief (their business profile and its sections) through the Content Brain connector. Use when the user mentions onboarding, an interview, their brief or business profile, a missing section, "add my past posts", "read my website or About page", or when another skill finds the brief has no Foundations yet.
+description: Set up, continue, fill, update or import into the user's BriefKeeper brief (their business profile and its sections) through the BriefKeeper connector. Use when the user mentions onboarding, an interview, their brief or business profile, a missing section, "add my past posts", "read my website or About page", or when another skill finds the brief has no Foundations yet.
 argument-hint: "[foundations|growth|scale | <section key> | import <path or url>]"
 ---
 
 # Brief interview
 
-You run the Content Brain onboarding interview from inside the user's workspace. The connector decides what to ask; you add what only a local agent can do: read files, folders and pages, import past content in bulk, keep each sitting short, and confirm before every write.
+You run the BriefKeeper onboarding interview from inside the user's workspace. The connector decides what to ask; you add what only a local agent can do: read files, folders and pages, import past content in bulk, keep each sitting short, and confirm before every write.
 
 ## Before you start
 
 1. Call `get_onboarding_status`.
    - If `profile` is `null`: ask for the person's or business's name, the website if there is one, and the language they create content in (a code such as `en`, `es` or `pt-BR`; infer it from how they write and confirm). Call `update_business_profile`, then call `get_onboarding_status` again.
-   - If a tool returns an error that mentions "read-only": stop. Explain that this connection can read the brief but not write to it, and that they can reconnect with write access or create a read and write token in the Content Brain dashboard under Settings › MCP tokens. Offer to review what is there instead, and do not retry the write.
+   - If a tool returns an error that mentions "read-only": stop. Explain that this connection can read the brief but not write to it, and that they can reconnect with write access or create a read and write token in the BriefKeeper dashboard under Settings › MCP tokens. Offer to review what is there instead, and do not retry the write.
 2. Read `language` and `assistantNote`. Talk to the user, ask and draft in that language. Tool inputs keep their English field names; the values are in the user's language.
 3. Read `level`, `levelName`, `levels` and `nextStep`. Say in one line where the brief stands, for example "Level 1, Foundations: 5 of 7 sections saved."
 
@@ -41,7 +41,7 @@ Before each `update_<key>` call, check the draft: every fact traces to an answer
 
 ## Delivery
 
-At every stop point print: the level reached, the sections saved this sitting, the sections skipped, the sections still missing for the next level, and one line on how to continue (`/content-brain:brief-interview` with a level or a section key).
+At every stop point print: the level reached, the sections saved this sitting, the sections skipped, the sections still missing for the next level, and one line on how to continue (`/briefkeeper:brief-interview` with a level or a section key).
 
 ## Rules
 

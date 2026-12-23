@@ -1,12 +1,12 @@
 {
   "name": "moonside",
-  "description": "Plugins by Moonside. Content Brain first.",
+  "description": "Plugins by Moonside. BriefKeeper first.",
   "owner": { "name": "Juan Carlos Quintero", "url": "https://github.com/juancarlosqr" },
   "plugins": [
     {
-      "name": "content-brain",
+      "name": "briefkeeper",
       "source": "./",
-      "description": "Interview, import and maintain your Content Brain brief through the Content Brain connector.",
+      "description": "Interview, import and maintain your BriefKeeper brief through the BriefKeeper connector.",
       "category": "productivity"
     }
   ]

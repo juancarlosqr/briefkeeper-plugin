@@ -49,10 +49,10 @@ Print, in this order:
 2. Saved this sitting: section titles.
 3. Skipped: section titles, with the reason if the user gave one.
 4. Still missing for the next level: section titles.
-5. How to continue: `/content-brain:brief-interview`, optionally with a level or a section key.
+5. How to continue: `/briefkeeper:brief-interview`, optionally with a level or a section key.
 
 ## Scripts for the two failure paths
 
-**No profile.** "There is no Content Brain profile yet. What is the name of the person or business the brief is for, and the website if there is one?" Then infer the content language from how they write, confirm it, and call `update_business_profile`.
+**No profile.** "There is no BriefKeeper profile yet. What is the name of the person or business the brief is for, and the website if there is one?" Then infer the content language from how they write, confirm it, and call `update_business_profile`.
 
-**Read-only connection.** "This connection can read your brief but not write to it. To save sections, reconnect Content Brain with write access, or create a read and write token in your dashboard under Settings › MCP tokens. Until then I can walk through the questions and give you the drafts to paste in yourself." Do not retry the write.
+**Read-only connection.** "This connection can read your brief but not write to it. To save sections, reconnect BriefKeeper with write access, or create a read and write token in your dashboard under Settings › MCP tokens. Until then I can walk through the questions and give you the drafts to paste in yourself." Do not retry the write.

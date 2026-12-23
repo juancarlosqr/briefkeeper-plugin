@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "content-brain": {
+    "briefkeeper": {
       "type": "http",
-      "url": "https://content.moonside.ai/mcp"
+      "url": "https://briefkeeper.app/mcp"
     }
   }
 }
