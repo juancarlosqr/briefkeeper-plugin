@@ -1,19 +1,24 @@
+![BriefKeeper](.github/logo.png)
+
 # BriefKeeper plugin
 
-BriefKeeper holds one marketing brief per person or business: who you are, who you serve, how you sound, what you offer, where you publish and what you never say. AI tools read it over MCP and write in your voice. This plugin brings the brief into Claude with the BriefKeeper connector and a skill that fills the brief with you, from your own files and your past content.
+BriefKeeper keeps your content brief in one place: who you help, what you sell, how you sound and what you never say. Your AI app reads it before it writes for you, so you explain your business once and not in every new chat.
 
-## What you get
+This plugin connects your AI app to your brief and adds two skills. It works in Claude, ChatGPT, Codex, Cursor, Antigravity and Gemini CLI.
 
-| Skill | When Claude uses it | What it does |
-| --- | --- | --- |
-| `brief-interview` | You ask to set up, continue, update or import into your brief, mention onboarding or a missing section, or say "add my past posts" or "read my website". | Runs the BriefKeeper interview level by level, reads the files, folders and pages you point it at, imports past posts and scripts into your examples, and saves each section only after you confirm it. |
+## What you can ask for
 
-The connector itself gives Claude the BriefKeeper tools: read the brief (whole, by section, or narrowed to one channel), check what is missing, and save sections.
+| Say | What happens |
+| --- | --- |
+| "Help me set up my content brief" | The `brief-interview` skill asks you a few questions at a time. It reads the pages and files you give it first, shows you each section, and saves it when you say yes. |
+| "Add my past posts to my brief" | The same skill picks good examples from your posts, scripts or newsletters and saves them, so your AI can hear how you sound. |
+| "Check this draft against my brief" | The `brief-review` skill looks for words you never use, compares voice, length and offer with your brief, and lists what to fix. |
+| "What is missing in my brief?" | The same skill finds gaps and contradictions in the brief itself. |
+| "Read my content brief before you write this post" | Your AI gets the brief, or only the part for the channel you name, and writes. |
 
-## Requirements
+## What you need
 
-- A BriefKeeper account at [briefkeeper.app](https://briefkeeper.app) (free).
-- Claude Code with plugin support, or claude.ai / Claude Desktop with plugins enabled.
+A BriefKeeper account. You can make one at [briefkeeper.app](https://briefkeeper.app) or when your app asks you to sign in. BriefKeeper is free, forever. It is in beta, so details can still change.
 
 ## Install
 
@@ -24,41 +29,55 @@ claude plugin marketplace add juancarlosqr/briefkeeper-plugin
 claude plugin install briefkeeper@moonside
 ```
 
-Then start a session, run `/mcp` and sign in to `briefkeeper`. The skill is available as `/briefkeeper:brief-interview`, and Claude also picks it up on its own when the conversation fits.
+Start a session, run `/mcp` and sign in to `briefkeeper`. If you added the server by hand before, remove that one with `claude mcp remove briefkeeper`, or you have it twice.
 
-If you added the server earlier with `claude mcp add briefkeeper …`, you now have it twice. Remove one with `claude mcp remove briefkeeper`.
+**Claude on the web and on the desktop**
 
-**claude.ai and Claude Desktop**
+Open Customize, then Plugins. Press Add, then "Add marketplace", and paste `https://github.com/juancarlosqr/briefkeeper-plugin`. Install BriefKeeper from the list and connect it with your account.
 
-Go to Customize › Plugins › Add › Add marketplace, paste `https://github.com/juancarlosqr/briefkeeper-plugin`, and install BriefKeeper from the list. Then open the plugin's Connectors tab and connect BriefKeeper with your account. The marketplace keeps the plugin current as new versions are published.
+**Codex**
 
-If you prefer a one-off copy, download this repository as a zip and use Customize › Plugins › Add › Upload plugin instead; updates then mean uploading again.
+```bash
+codex plugin marketplace add juancarlosqr/briefkeeper-plugin
+```
 
-**Other agents**
+Then install BriefKeeper from the Plugins Directory and sign in.
 
-The skill is plain Markdown under `skills/`, so the [`skills` CLI](https://skills.sh) can install it for agents that support Agent Skills. Connect the MCP server separately with your agent's own command; the connect page in your BriefKeeper dashboard lists them.
+**Antigravity**
 
-## Use it
+```bash
+agy plugin install https://github.com/juancarlosqr/briefkeeper-plugin
+```
 
-Start with "Set up my BriefKeeper brief" or `/briefkeeper:brief-interview`. Have your material ready: your About page or website, past posts or scripts, a pricing page, testimonials. Claude reads them first and only asks what they do not answer. Each section is shown to you before it is saved. A sitting is about 15 to 20 questions; stop whenever you like and continue later with `/briefkeeper:brief-interview growth` or a section key such as `/briefkeeper:brief-interview offers`.
+**Gemini CLI**
 
-The brief fills in three levels. Foundations (seven sections) is what an AI needs to write the right things to the right person. Growth adds your voice and your channels. Scale adds proof once you have clients.
+```bash
+gemini extensions install https://github.com/juancarlosqr/briefkeeper-plugin
+```
 
-## What data it sends
+**ChatGPT, Gemini, Grok, Muse, Cursor and other apps**
 
-- Your brief is fetched from `https://briefkeeper.app/mcp` into the conversation when a skill needs it, and sections you confirm are saved back the same way. Your account is the only place the brief is stored.
-- Files, folders and pages you point the interview at are read in your own environment. Only the section content you confirm leaves it.
-- Text you paste into the conversation goes to the model, as in any Claude conversation.
+You can connect BriefKeeper without the plugin. The steps for each app are on [the connect page](https://briefkeeper.app/docs/connect). You get everything but the two skills.
 
-Nothing is sent anywhere else, and the plugin stores nothing itself.
+## What data goes where
+
+- **Your brief** is stored in your BriefKeeper account, in a database in Frankfurt, Germany. When your AI app reads it, the text becomes part of your conversation, and the company behind that app handles it under its own terms.
+- **Changes** go to BriefKeeper when you ask for them. The interview shows you each section before it saves it. When you connect, you choose if the app may only read your brief or also change it.
+- **Drafts** you ask to check are sent to BriefKeeper, compared with your brief and not stored.
+- **Files and pages** you point to are opened by your AI app. BriefKeeper receives only the text of the sections you save.
+- **Usage** is counted, such as which tool was called. The content of your brief and your drafts is not part of that.
+
+The plugin has no code of its own. It holds the address of the BriefKeeper server and the two skills as text files. You can remove an app's access in your BriefKeeper account at any time.
+
+Read the [privacy policy](https://briefkeeper.app/privacy) and the [terms](https://briefkeeper.app/terms).
 
 ## Language
 
-The brief has a content language. Claude talks to you, asks and drafts in that language; field names stay in English.
+Your brief has a content language. The skills talk to you and draft in that language.
 
-## Roadmap
+## Help
 
-Next, in order: a review skill (check a draft against your brief, or find the gaps in the brief itself), a YouTube script skill, then LinkedIn posts and hooks, newsletter, and a planning skill that turns your content mix and cadence into a calendar.
+Write to [hello@briefkeeper.app](mailto:hello@briefkeeper.app).
 
 ## License
 
