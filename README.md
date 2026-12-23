@@ -4,7 +4,7 @@
 
 BriefKeeper keeps your content brief in one place: who you help, what you sell, how you sound and what you never say. Your AI app reads it before it writes for you, so you explain your business once and not in every new chat.
 
-This plugin connects your AI app to your brief and adds two skills. It works in Claude, ChatGPT, Codex, Cursor, Antigravity and Gemini CLI.
+This plugin connects your AI app to your brief and adds two skills. It is made for Claude, Codex, Antigravity and Gemini CLI. Other apps can connect to BriefKeeper without it.
 
 ## What you can ask for
 
@@ -35,13 +35,13 @@ Start a session, run `/mcp` and sign in to `briefkeeper`. If you added the serve
 
 Open Customize, then Plugins. Press Add, then "Add marketplace", and paste `https://github.com/juancarlosqr/briefkeeper-plugin`. Install BriefKeeper from the list and connect it with your account.
 
-**Codex**
+**Codex and the ChatGPT desktop app**
 
 ```bash
 codex plugin marketplace add juancarlosqr/briefkeeper-plugin
 ```
 
-Then install BriefKeeper from the Plugins Directory and sign in.
+Then open the Plugins Directory in the ChatGPT desktop app, choose the `moonside` marketplace, install BriefKeeper and sign in.
 
 **Antigravity**
 
@@ -55,19 +55,19 @@ agy plugin install https://github.com/juancarlosqr/briefkeeper-plugin
 gemini extensions install https://github.com/juancarlosqr/briefkeeper-plugin
 ```
 
-**ChatGPT, Gemini, Grok, Muse, Cursor and other apps**
+**ChatGPT in the browser, Gemini, Grok, Muse, Cursor and other apps**
 
 You can connect BriefKeeper without the plugin. The steps for each app are on [the connect page](https://briefkeeper.app/docs/connect). You get everything but the two skills.
 
 ## What data goes where
 
 - **Your brief** is stored in your BriefKeeper account, in a database in Frankfurt, Germany. When your AI app reads it, the text becomes part of your conversation, and the company behind that app handles it under its own terms.
-- **Changes** go to BriefKeeper when you ask for them. The interview shows you each section before it saves it. When you connect, you choose if the app may only read your brief or also change it.
+- **Changes** go to BriefKeeper when you ask for them. The interview shows you each section before it saves it.
 - **Drafts** you ask to check are sent to BriefKeeper, compared with your brief and not stored.
 - **Files and pages** you point to are opened by your AI app. BriefKeeper receives only the text of the sections you save.
 - **Usage** is counted, such as which tool was called. The content of your brief and your drafts is not part of that.
 
-The plugin has no code of its own. It holds the address of the BriefKeeper server and the two skills as text files. You can remove an app's access in your BriefKeeper account at any time.
+Before you allow an app, BriefKeeper shows what it can do. You can remove an app's access in your BriefKeeper account at any time. The plugin itself has no code: it holds the address of the BriefKeeper server and the two skills as text files.
 
 Read the [privacy policy](https://briefkeeper.app/privacy) and the [terms](https://briefkeeper.app/terms).
 

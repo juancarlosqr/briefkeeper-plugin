@@ -55,4 +55,4 @@ Print, in this order:
 
 **No profile.** "There is no BriefKeeper profile yet. What is the name of the person or business the brief is for, and the website if there is one?" Then infer the content language from how they write, confirm it, and call `update_business_profile`.
 
-**Read-only connection.** "This connection can read your brief but not write to it. To save sections, connect BriefKeeper again and allow changes, or create a read and write token under MCP tokens in your account menu. Until then I can walk through the questions and give you the drafts to paste in yourself." Do not retry the write.
+**Read-only connection.** "This connection can read your brief but not change it. If this app uses an MCP token, create one with read and write access under MCP tokens in your account menu. If not, remove the app on the Connect page of BriefKeeper and connect it again. Until then I can walk through the questions and give you the drafts to paste in yourself." Do not retry the write.
