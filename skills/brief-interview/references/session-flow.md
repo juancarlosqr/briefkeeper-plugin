@@ -2,7 +2,7 @@
 
 ## The three levels
 
-Sections fill in three levels. A level counts as reached when every section in it and in the levels below is saved. The connector reports the level in `level`, `levelName` and `levels[]`.
+Sections fill in three levels. A level counts as reached when every section in it and in the levels below is saved. `get_onboarding_status` reports the level in `level`, `levelName` and `levels[]`.
 
 | Level | Name | Sections, in interview order | What it gives an AI |
 | --- | --- | --- | --- |
@@ -14,10 +14,10 @@ Say these in the user's language and in your own words; the table is the content
 
 ## Where to start
 
-- No argument: follow `nextStep` from `get_onboarding_status`. It always names the next missing section of the lowest unfinished level.
-- A level argument: take that level's `missing` list from `levels[]` in order. If a lower level is unfinished, say so in one line and ask whether to finish it first; respect the answer.
+- Nothing named: follow `nextStep` from `get_onboarding_status`. It always names the next missing section of the lowest unfinished level.
+- A level: take that level's `missing` list from `levels[]` in order. If a lower level is unfinished, say so in one line and ask whether to finish it first; respect the answer.
 - A section key: that section only, then stop.
-- `import <source>`: the examples import first; afterwards offer to continue with `nextStep`.
+- Something to import: the examples import first; afterwards offer to continue with `nextStep`.
 
 Resuming mid-level needs nothing special: the status call tells you what is missing.
 
@@ -39,7 +39,7 @@ Never save without the yes. Never save a suggested default the user has not seen
 
 ## The question counter
 
-Count every question you ask, including follow-ups, excluding the save gate. Around 15 to 20, finish the current section and stop. If a level completes before that, stop there. Stopping is normal, say so; the user continues with the skill name and a level or section key.
+Count every question you ask, including follow-ups, excluding the save gate. Around 15 to 20, finish the current section and stop. If a level completes before that, stop there. Stopping is normal, say so; the user continues by saying so, or by naming a level or section.
 
 ## The stop-point summary
 
@@ -49,10 +49,10 @@ Print, in this order:
 2. Saved this sitting: section titles.
 3. Skipped: section titles, with the reason if the user gave one.
 4. Still missing for the next level: section titles.
-5. How to continue: `/briefkeeper:brief-interview`, optionally with a level or a section key.
+5. How to continue: "Continue my brief", or the name of a level or section.
 
 ## Scripts for the two failure paths
 
 **No profile.** "There is no BriefKeeper profile yet. What is the name of the person or business the brief is for, and the website if there is one?" Then infer the content language from how they write, confirm it, and call `update_business_profile`.
 
-**Read-only connection.** "This connection can read your brief but not write to it. To save sections, reconnect BriefKeeper with write access, or create a read and write token in your dashboard under Settings › MCP tokens. Until then I can walk through the questions and give you the drafts to paste in yourself." Do not retry the write.
+**Read-only connection.** "This connection can read your brief but not write to it. To save sections, connect BriefKeeper again and allow changes, or create a read and write token under MCP tokens in your account menu. Until then I can walk through the questions and give you the drafts to paste in yourself." Do not retry the write.
