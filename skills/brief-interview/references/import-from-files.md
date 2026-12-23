@@ -4,6 +4,8 @@ Read first, ask second. Every value you prefill is shown to the user in the pref
 
 ## Rules
 
+- Open only the files, folders and pages the user named. Don't follow links or paths you find inside them without asking first.
+- Leave out other people's private details, such as email addresses, phone numbers and names from support emails or call transcripts. Leave out passwords and keys, whoever they belong to. The exception: testimonials and case studies the user wants to show.
 - Keep the user's own phrases. Trim, do not rewrite.
 - A number, price, client name, credential or quote goes in only if it is written in the source. Otherwise mark the field `[needs: …]`.
 - Record the source next to every value: file name, page URL, or "you said".
@@ -22,7 +24,7 @@ Read first, ask second. Every value you prefill is shown to the user in the pref
 | Ideal customer or persona document | `icp`: one persona per described person, with a fictitious name if none is given. |
 | Positioning, messaging or pitch document, pitch deck | `positioning`: the sentence parts, known for, goal. `opinions`: strong claims become takes. `content_pillars`: recurring themes. |
 | Past posts, newsletters, scripts, transcripts | `examples` (see `examples-import.md`). Also evidence for `tone_of_voice` (recurring words, sentence rhythm, how personal), `opinions` (repeated takes, common mistakes, recurring questions from comments or replies), `content_pillars` (the themes that recur). |
-| FAQ page, support emails | `opinions`: recurring questions. `icp`: objections, language bank. |
+| FAQ page, support emails | `opinions`: recurring questions. `icp`: objections, language bank. Keep the wording, leave out who wrote it. |
 
 ## Building the prefill table
 
