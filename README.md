@@ -79,6 +79,8 @@ Your brief has a content language. The skills talk to you and draft in that lang
 
 Write to [hello@briefkeeper.app](mailto:hello@briefkeeper.app).
 
+Found a security problem? Write to the same address and please don't open a public issue.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
