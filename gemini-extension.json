@@ -1,0 +1,10 @@
+{
+  "name": "briefkeeper",
+  "version": "0.2.0",
+  "description": "Keep your business facts, audience and tone of voice in one brief. Your AI reads it before it writes, fills it in with you and checks drafts against it.",
+  "mcpServers": {
+    "briefkeeper": {
+      "httpUrl": "https://briefkeeper.app/mcp"
+    }
+  }
+}

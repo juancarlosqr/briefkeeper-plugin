@@ -1,11 +1,27 @@
 {
   "name": "briefkeeper",
-  "displayName": "BriefKeeper",
-  "version": "0.1.0",
-  "description": "Set up and maintain your BriefKeeper brief from Claude: an interview that reads your files and website, imports your past content, and saves confirmed sections through the BriefKeeper connector.",
-  "author": { "name": "Juan Carlos Quintero", "url": "https://github.com/juancarlosqr" },
+  "version": "0.2.0",
+  "description": "Keep your business facts, audience and tone of voice in one brief. Your AI reads it before it writes, fills it in with you and checks drafts against it.",
+  "author": {
+    "name": "Juan Carlos Quintero",
+    "url": "https://github.com/juancarlosqr"
+  },
   "homepage": "https://briefkeeper.app",
   "repository": "https://github.com/juancarlosqr/briefkeeper-plugin",
   "license": "MIT",
-  "keywords": ["marketing", "content", "brief", "brand-voice", "mcp", "youtube", "linkedin"]
+  "keywords": [
+    "content",
+    "brief",
+    "brand-voice",
+    "tone-of-voice",
+    "marketing",
+    "writing",
+    "mcp"
+  ],
+  "displayName": "BriefKeeper",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://briefkeeper.app/docs/connect",
+  "supportUrl": "https://briefkeeper.app/docs/connect",
+  "privacyPolicyUrl": "https://briefkeeper.app/privacy",
+  "termsOfServiceUrl": "https://briefkeeper.app/terms"
 }

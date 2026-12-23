@@ -1,0 +1,22 @@
+{
+  "name": "briefkeeper",
+  "version": "0.2.0",
+  "description": "Keep your business facts, audience and tone of voice in one brief. Your AI reads it before it writes, fills it in with you and checks drafts against it.",
+  "author": {
+    "name": "Juan Carlos Quintero"
+  },
+  "homepage": "https://briefkeeper.app",
+  "repository": "https://github.com/juancarlosqr/briefkeeper-plugin",
+  "license": "MIT",
+  "keywords": [
+    "content",
+    "brief",
+    "brand-voice",
+    "tone-of-voice",
+    "marketing",
+    "writing",
+    "mcp"
+  ],
+  "logo": "assets/icon.png",
+  "mcpServers": "./.mcp.json"
+}
