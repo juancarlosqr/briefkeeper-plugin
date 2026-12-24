@@ -3,20 +3,7 @@
   "mcpServers": {
     "briefkeeper": {
       "type": "streamable-http",
-      "url": "https://briefkeeper.app/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "authorizationUrl": "https://briefkeeper.app/api/auth/oauth2/authorize",
-            "tokenUrl": "https://briefkeeper.app/api/auth/oauth2/token",
-            "registrationUrl": "https://briefkeeper.app/api/auth/oauth2/register",
-            "client": {
-              "mode": "dcr"
-            }
-          }
-        }
-      }
+      "url": "https://briefkeeper.app/mcp"
     }
   }
 }
