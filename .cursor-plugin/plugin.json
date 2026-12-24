@@ -16,6 +16,5 @@
     "marketing",
     "writing",
     "mcp"
-  ],
-  "mcpServers": "./.mcp.json"
+  ]
 }

@@ -14,7 +14,7 @@ If you can't tell which one they want, ask. This skill saves nothing. To change 
 
 ## Before you start
 
-1. You need the BriefKeeper tools, such as `get_onboarding_status`. If they are missing, say that BriefKeeper isn't connected and point to https://briefkeeper.app/docs/connect. Stop there.
+1. You need the BriefKeeper tools, such as `get_onboarding_status`. If they are missing, say that BriefKeeper isn't connected, and ask the user to connect it in this app's list of plugins or connectors and sign in. Stop there.
 2. Call `get_onboarding_status`. If `profile` is `null`, there is no brief to compare with: say so, offer `brief-interview`, and stop.
 3. Read `language` and `assistantNote`, and talk to the user in that language.
 

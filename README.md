@@ -2,7 +2,7 @@
 
 BriefKeeper keeps your content brief in one place: who you help, what you sell, how you sound and what you never say. Your AI app reads it before it writes for you, so you explain your business once and not in every new chat.
 
-This plugin connects your AI app to your brief and adds two skills. It is made for Claude, Codex, Antigravity and Gemini CLI. Other apps can connect to BriefKeeper without it.
+This plugin connects your AI app to your brief and adds two skills: an interview that fills in the brief with you, and a check for your drafts.
 
 ## What you can ask for
 
@@ -18,44 +18,14 @@ This plugin connects your AI app to your brief and adds two skills. It is made f
 
 A BriefKeeper account. You can make one at [briefkeeper.app](https://briefkeeper.app) or when your app asks you to sign in. BriefKeeper is free, forever. It is in beta, so details can still change.
 
-## Install
+## How to start
 
-**Claude Code**
+1. Add the plugin and sign in to BriefKeeper when your app asks you to.
+2. Start a new chat and say: "Help me set up my content brief".
 
-```bash
-claude plugin marketplace add juancarlosqr/briefkeeper-plugin
-claude plugin install briefkeeper@moonside
-```
+If you connected BriefKeeper before you added the plugin, remove the older connection, or you have it twice.
 
-Start a session, run `/mcp` and sign in to `briefkeeper`. If you added the server by hand before, remove that one with `claude mcp remove briefkeeper`, or you have it twice.
-
-**Claude on the web and on the desktop**
-
-Open [Plugins](https://claude.ai/customize/plugins). Press Add, then "Add marketplace", and paste `https://github.com/juancarlosqr/briefkeeper-plugin`. Install BriefKeeper from the list and connect it with your account.
-
-**Codex and the ChatGPT desktop app**
-
-```bash
-codex plugin marketplace add juancarlosqr/briefkeeper-plugin
-```
-
-Then open the Plugins Directory in the ChatGPT desktop app, choose the `moonside` marketplace, install BriefKeeper and sign in.
-
-**Antigravity**
-
-```bash
-agy plugin install https://github.com/juancarlosqr/briefkeeper-plugin
-```
-
-**Gemini CLI**
-
-```bash
-gemini extensions install https://github.com/juancarlosqr/briefkeeper-plugin
-```
-
-**ChatGPT in the browser, Gemini, Grok, Muse, Cursor and other apps**
-
-You can connect BriefKeeper without the plugin. The steps for each app are on [the connect page](https://briefkeeper.app/docs/connect). You get everything but the two skills.
+The steps for every app, with or without the plugin, are on [the connect page](https://briefkeeper.app/docs/connect).
 
 ## What data goes where
 
@@ -75,10 +45,10 @@ Your brief has a content language. The skills talk to you and draft in that lang
 
 ## Help
 
-Write to [hello@briefkeeper.app](mailto:hello@briefkeeper.app).
+Write to hello@briefkeeper.app.
 
 Found a security problem? Write to the same address and please don't open a public issue.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT.
