@@ -19,7 +19,6 @@
     "mcp"
   ],
   "displayName": "BriefKeeper",
-  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://briefkeeper.app/docs/connect",
   "supportUrl": "https://briefkeeper.app/docs/connect",
   "privacyPolicyUrl": "https://briefkeeper.app/privacy",

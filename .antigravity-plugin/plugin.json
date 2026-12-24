@@ -20,7 +20,6 @@
     "mcp"
   ],
   "displayName": "BriefKeeper",
-  "logo": "assets/icon.png",
   "suggestedPrompts": [
     "Read my content brief before you write this post",
     "Help me set up my content brief",

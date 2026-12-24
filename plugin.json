@@ -42,9 +42,7 @@
           "Check this draft against my brief"
         ],
         "brandColor": "#1F6B2C",
-        "brandColorDark": "#A3E635",
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
+        "brandColorDark": "#A3E635"
       },
       "onboardingSkill": "./skills/brief-interview/SKILL.md",
       "review": {

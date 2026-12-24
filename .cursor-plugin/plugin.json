@@ -17,6 +17,5 @@
     "writing",
     "mcp"
   ],
-  "logo": "assets/icon.png",
   "mcpServers": "./.mcp.json"
 }

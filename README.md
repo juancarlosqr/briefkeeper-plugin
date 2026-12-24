@@ -1,5 +1,3 @@
-![BriefKeeper](.github/logo.png)
-
 # BriefKeeper plugin
 
 BriefKeeper keeps your content brief in one place: who you help, what you sell, how you sound and what you never say. Your AI app reads it before it writes for you, so you explain your business once and not in every new chat.
