@@ -33,7 +33,7 @@ Start a session, run `/mcp` and sign in to `briefkeeper`. If you added the serve
 
 **Claude on the web and on the desktop**
 
-Open Customize, then Plugins. Press Add, then "Add marketplace", and paste `https://github.com/juancarlosqr/briefkeeper-plugin`. Install BriefKeeper from the list and connect it with your account.
+Open [Plugins](https://claude.ai/customize/plugins). Press Add, then "Add marketplace", and paste `https://github.com/juancarlosqr/briefkeeper-plugin`. Install BriefKeeper from the list and connect it with your account.
 
 **Codex and the ChatGPT desktop app**
 
