@@ -1,8 +1,8 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "briefkeeper",
-  "version": "0.2.0",
-  "description": "Keep your business facts, audience and tone of voice in one brief. Your AI reads it before it writes, fills it in with you and checks drafts against it.",
+  "version": "0.2.1",
+  "description": "Your business, audience and brand guidelines for writing in one content brief. Your AI reads it before writing marketing and checks drafts for tone of voice.",
   "author": {
     "name": "Juan Carlos Quintero",
     "url": "https://github.com/juancarlosqr"
